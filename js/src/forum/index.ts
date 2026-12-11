@@ -36,12 +36,6 @@ function blockAt(text: string, cursor: number): { start: number; end: number; bo
 }
 
 app.initializers.add('ernestdefoe/recipes', () => {
-  // The recipe directory. The page is its own chunk: only its visitors load it.
-  app.routes.recipes = {
-    path: '/recipes',
-    component: () => import('./components/RecipesPage').then(async (page) => (await page.loadCore(), page)),
-  };
-
   // String form: IndexSidebar may sit in a lazy chunk, and extending an
   // imported copy would patch one core never renders.
   extend('flarum/forum/components/IndexSidebar', 'navItems', function (items: ItemList<any>) {
@@ -124,3 +118,5 @@ app.initializers.add('ernestdefoe/recipes', () => {
     );
   });
 });
+
+export { default as extend } from './extend';
