@@ -17,7 +17,7 @@ use Psr\Http\Message\UploadedFileInterface;
 use Psr\Http\Server\RequestHandlerInterface;
 
 /**
- * POST /api/recipes/photos   (multipart, field `photo`)  →  { "url": "…" }
+ * POST /api/recipes/photos   (multipart, field `photo`)  →  { "url": "…" }.
  *
  * For the recipe form: the photo is stored now, and the post that shows it is
  * checked when it is SAVED (CheckImages), because the post does not exist yet.

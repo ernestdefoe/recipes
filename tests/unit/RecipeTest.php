@@ -82,7 +82,7 @@ TXT;
 
     public function test_limits(): void
     {
-        $recipe = Recipe::parse("title: ".str_repeat('x', 500)."\nservings: 5000\n\n[ingredients]\n".str_repeat("1 egg\n", 300).'[/ingredients]');
+        $recipe = Recipe::parse('title: '.str_repeat('x', 500)."\nservings: 5000\n\n[ingredients]\n".str_repeat("1 egg\n", 300).'[/ingredients]');
 
         $this->assertSame(Recipe::MAX_TITLE + 1, mb_strlen($recipe->title), 'clipped, with an ellipsis');
         $this->assertNull($recipe->servings);
@@ -102,7 +102,7 @@ TXT;
     public function test_based_on_is_a_post_id_or_nothing(): void
     {
         $this->assertSame(42, Recipe::parse("title: Vegan pancakes\nbased-on: 42")->basedOn);
-        $this->assertSame(42, Recipe::parse("Based-On:  42 ")->basedOn);
+        $this->assertSame(42, Recipe::parse('Based-On:  42 ')->basedOn);
 
         foreach (['0', '-3', 'abc', '42; DROP', 'https://example.com/d/1', ''] as $value) {
             $this->assertNull(Recipe::parse("based-on: $value")->basedOn, $value);

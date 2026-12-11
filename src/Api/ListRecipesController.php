@@ -10,7 +10,7 @@ use Psr\Http\Message\ServerRequestInterface;
 use Psr\Http\Server\RequestHandlerInterface;
 
 /**
- * GET /api/recipes
+ * GET /api/recipes.
  *
  *   ?filter[q]=soup&filter[tag]=baking&page[offset]=20&page[limit]=20   the directory
  *   ?filter[related]=12,15                                                variants of, and originals of, posts on a page

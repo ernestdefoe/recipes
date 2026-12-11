@@ -58,12 +58,12 @@ class DirectoryTest extends TestCase
             Post::class => [
                 $p(11, 1, 1, "title: Tomato soup\nservings: 4\ncook: 20m"),
                 $p(12, 1, 2, "title: Vegan tomato soup\nbased-on: 11"),
-                $p(21, 2, 1, "title: Secret soup", ['is_private' => true]),
-                $p(31, 3, 1, "title: Staff stew"),
-                $p(41, 4, 1, "title: Withheld", ['hidden_at' => $old, 'hidden_user_id' => 1]),
+                $p(21, 2, 1, 'title: Secret soup', ['is_private' => true]),
+                $p(31, 3, 1, 'title: Staff stew'),
+                $p(41, 4, 1, 'title: Withheld', ['hidden_at' => $old, 'hidden_user_id' => 1]),
                 $p(51, 5, 1, "title: Smoky soup\nbased-on: 11"),
-                $p(53, 5, 3, "title: 50% rye loaf"),
-                $p(54, 5, 4, "title: snake_case stew"),
+                $p(53, 5, 3, 'title: 50% rye loaf'),
+                $p(54, 5, 4, 'title: snake_case stew'),
                 ['id' => 52, 'discussion_id' => 5, 'number' => 2, 'created_at' => $old, 'user_id' => 2, 'type' => 'comment', 'content' => '<t>100% delicious_soup</t>'],
             ],
         ]);

@@ -7,14 +7,14 @@ use ErnestDefoe\Recipes\Fields;
 use ErnestDefoe\Recipes\Formatter\Blocks;
 use ErnestDefoe\Recipes\Formatter\Labels;
 use ErnestDefoe\Recipes\Recipe;
-use Flarum\Frontend\Document;
 use Flarum\Discussion\Discussion;
+use Flarum\Frontend\Document;
 use Flarum\Http\RequestUtil;
 use Flarum\Http\SlugManager;
 use Flarum\Http\UrlGenerator;
-use Flarum\User\User;
 use Flarum\Post\CommentPost;
 use Flarum\Post\Post;
+use Flarum\User\User;
 use Psr\Http\Message\ServerRequestInterface;
 
 /**

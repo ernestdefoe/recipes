@@ -216,6 +216,7 @@ class PhotosTest extends TestCase
         $this->assertSame(1, $this->app()->getContainer()->make(Photos::class)->pruneAbandoned());
         $this->assertFalse($this->exists($body['url']));
     }
+
     #[Test]
     public function pruning_a_batch_costs_the_same_few_queries_however_many_photos()
     {
