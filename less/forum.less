@@ -42,7 +42,8 @@
 
 .Recipe-print {
   order: 2;
-  margin: -6px -10px 0 auto;
+  margin-block: -6px 0;
+  margin-inline: auto -10px;
   color: var(--muted-color);
 }
 
@@ -111,7 +112,7 @@
   display: inline-flex;
   align-items: center;
   gap: 2px;
-  margin-left: -8px;
+  margin-inline-start: -8px;
 
   .Button--icon {
     width: 28px;
@@ -241,7 +242,7 @@
 }
 
 .Recipe-untick {
-  margin-left: auto;
+  margin-inline-start: auto;
   padding: 0;
   font-size: 13px;
   font-weight: 600;
@@ -259,14 +260,15 @@
 
 .Recipe-step {
   position: relative;
-  padding: 7px 0 7px 2.5em;
+  padding-block: 7px;
+  padding-inline: 2.5em 0;
   counter-increment: recipe-step;
 
   &::before {
     content: counter(recipe-step);
     position: absolute;
     top: 7px;
-    left: 0;
+    inset-inline-start: 0;
     width: 1.75em;
     height: 1.75em;
     border-radius: 50%;
@@ -283,7 +285,7 @@
   .Recipe-check {
     position: absolute;
     top: 7px;
-    left: 0;
+    inset-inline-start: 0;
     width: 1.75em;
     height: 1.75em;
     margin: 0;
@@ -478,7 +480,7 @@ button.Recipe-timer {
   color: var(--muted-color);
 
   .icon {
-    margin-right: 4px;
+    margin-inline-end: 4px;
   }
 }
 
@@ -496,7 +498,7 @@ button.Recipe-timer {
   position: absolute;
   z-index: 2;
   top: 100%;
-  right: 0;
+  inset-inline-end: 0;
   min-width: 200px;
   padding: 6px 0;
   border-radius: var(--border-radius);
@@ -516,7 +518,7 @@ button.Recipe-timer {
   background: none;
   color: var(--text-color);
   font: inherit;
-  text-align: left;
+  text-align: start;
   cursor: pointer;
 
   &:hover,
@@ -611,7 +613,7 @@ button.Recipe-timer {
 .RecipesPage-variant {
   position: absolute;
   top: 8px;
-  left: 8px;
+  inset-inline-start: 8px;
   padding: 2px 8px;
   border-radius: 999px;
   background: var(--body-bg);
